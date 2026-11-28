@@ -5,7 +5,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Year:** 2001 (inferred: project L1202A Console: L1202A, which it is about (traced))
 - **Console:** Archived - Done - L1202A Console
 - **Project:** L1202A Console
-- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - P45 - Cue Line Selector Schematic.jpg`
+- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - [DWG 14-001-02-001] - P45 - Cue Line Selector Schematic.jpg`
 - **SHA-256:** `b770807446cd030bfb87b62b4ce7b020290a13491bb6dea7036004acc9e070be`
 - **Size:** 326,112 bytes
 - **Pages:** 1

@@ -10,7 +10,7 @@ Wiki page: [L1202A](../../../../PAGES/L1202A.md)
 ## Title block (found by software, read by eye)
 
 
-- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - P46 - Input Line Selector Schematic.jpg`
+- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - [DWG 14-001-02-002] - P46 - Input Line Selector Schematic.jpg`
 - **SHA-256:** `ae6a0a25c17b95342f009199a5374901a5b3983fac5367ff098e283fecc82d5f`
 - **Size:** 69,220 bytes
 - **Pages:** 1
@@ -63,7 +63,7 @@ CCAi
 
 ```json
 {
- "file": "Consoles/Models/L1202A/L1202A - P46 - Input Line Selector Schematic.jpg",
+ "file": "Consoles/Models/L1202A/L1202A - [DWG 14-001-02-002] - P46 - Input Line Selector Schematic.jpg",
  "sha256": "ae6a0a25c17b95342f009199a5374901a5b3983fac5367ff098e283fecc82d5f",
  "kind": "module",
  "models": [

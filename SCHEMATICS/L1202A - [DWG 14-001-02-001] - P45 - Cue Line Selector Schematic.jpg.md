@@ -10,7 +10,7 @@ Wiki page: [L1202A](../../../../PAGES/L1202A.md)
 ## Title block (found by software, read by eye)
 
 
-- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - P45 - Cue Line Selector Schematic.jpg`
+- **Original file:** `WBSps.env/WBS Photos-1-001/L1202A - [DWG 14-001-02-001] - P45 - Cue Line Selector Schematic.jpg`
 - **SHA-256:** `0ae13b5c35fde39c973867cfae2c4714629f1a3870ca4640a733b9cb991d96d0`
 - **Size:** 71,130 bytes
 - **Pages:** 1
@@ -77,7 +77,7 @@ Scale
 
 ```json
 {
- "file": "Consoles/Models/L1202A/L1202A - P45 - Cue Line Selector Schematic.jpg",
+ "file": "Consoles/Models/L1202A/L1202A - [DWG 14-001-02-001] - P45 - Cue Line Selector Schematic.jpg",
  "sha256": "0ae13b5c35fde39c973867cfae2c4714629f1a3870ca4640a733b9cb991d96d0",
  "kind": "module",
  "models": [

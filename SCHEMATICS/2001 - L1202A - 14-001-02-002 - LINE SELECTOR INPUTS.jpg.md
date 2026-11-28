@@ -5,7 +5,7 @@ Wiki page: [Consoles](../../../../PAGES/Consoles.md)
 - **Year:** 2001 (inferred: project L1202A Console: L1202A, which it is about (traced))
 - **Console:** Archived - Done - L1202A Console
 - **Project:** L1202A Console
-- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - P46 - Input Line Selector Schematic.jpg`
+- **Original file:** `WBSps.env/PUBLIC/Manuals + tech DOCUMENTS/Consoles/Archived - Done - L1202A Console/L1202A - [DWG 14-001-02-002] - P46 - Input Line Selector Schematic.jpg`
 - **SHA-256:** `5c630f8f6920bf97eefd6caac0124bce95834549e28d048fb1762150a30ccfbd`
 - **Size:** 311,718 bytes
 - **Pages:** 1
